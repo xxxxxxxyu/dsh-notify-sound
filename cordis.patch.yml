@@ -1,0 +1,4 @@
+# dsh-notify-sound bundle patch
+- insert:
+    - id: notify-sound
+      name: 'dsh-notify-sound'
